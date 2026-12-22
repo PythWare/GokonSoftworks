@@ -1,8 +1,8 @@
-# The future of GokonSoftworks, supporting Team Ninja and Gust games for modding as well as RDB/fdata formats
+# GokonSoftworks as of 12/22/2026
 
-More games are planned to be supported. For example, Dead or Alive games are planned for modding support (specifically DOA 5 and older games since Team Ninja is still working on DOA 6). I've looked into the formats Team Ninja and Gust uses. Regarding Gust, Atelier games are planned for modding support in GokonSoftworks. I want GokonSoftworks to be the true foundation of all Koei Tecmo PC games for modding.
+Plans have changed, I was originally going to expand GokonSoftworks to cover games by Gust, Team Ninja, and RDB/fdata based games but I changed my mind. DeathChaos25 is still maintaining fdata_dump so it's pointless for me to support fdata in GS, also there's already tools for handling RDB. So GokonSoftworks will remain as linkdata v1/v2 toolware since it is the best tool for unpacking Koei Tecmo games using those container formats, nothing unpacks deeper than GS especially with subcontainer unpacking. I still don't own every linkdata v1/v2 game such as the Samurai Warriors 4 games but whenever I do i'll add them as GS supported games.
 
-Lastly, the RDB and fdata formats newer Koei Tecmo games use will be supported by GokonSoftworks. Due to the scale of that, it will take a few months to fully complete GokonSoftworks' new overhaul since RDB and fdata are vastly different from LINKDATA v1 and v2.
+I will be supporting Gust and Team Ninja games with my AlembicSensLabs repository instead of making GS handle it. So anyone wanting to unpack Atelier games or Team Ninja games can use AlembicSensLabs when it's ready for release
 
 # Release Notes of GokonSoftworks 3.03
 
